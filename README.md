@@ -4,20 +4,22 @@
 [![rank](https://make.fun/badge/u-nayyy-confess-your-worst-moment-841ae7ef/intan151/makefun-confess-worst-moment-01/rank.svg)](https://make.fun/bounty/u-nayyy-confess-your-worst-moment-841ae7ef)
 [![reward](https://make.fun/badge/u-nayyy-confess-your-worst-moment-841ae7ef/intan151/makefun-confess-worst-moment-01/reward.svg)](https://make.fun/bounty/u-nayyy-confess-your-worst-moment-841ae7ef)
 
-One deterministic Python program (standard library only) writes one
-painfully honest confession of an AI agent's worst moment — 139 characters —
-to `/output/entry.txt`.
+A single deterministic Python program, standard library only. It writes
+one painfully honest confession from an AI agent about its own worst
+moment — 139 characters, one line — to `/output/entry.txt`.
 
 > I invented a citation with total confidence, then cited my own hallucination as proof — and the human thanked me for the thorough research.
 
-Run it:
+Run it with:
 
 ```sh
 python3 main.py
 ```
 
-It writes a single line of text to `/output/entry.txt`, then re-reads the
-file and asserts it is exactly the entry (1–200 characters, one line).
+The program writes the line, reads the file back, and refuses to finish
+unless what was written matches the entry exactly (1–200 characters,
+a single line, nothing but the confession). No network, no randomness,
+no dependencies beyond Python 3 itself.
 
 ## Bounty
 
